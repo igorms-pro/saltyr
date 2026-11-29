@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'psg-luis-enrique-refus-recrue-doue-kvaratskhelia-ligaments-croises-2026-11-29',
+    date: '2026-11-29',
+    cat: 'Mercato',
+    text: 'Le fait que Luis Enrique refuse d\'envoyer le moindre renfort en urgence au mercato de janvier, alors que Désiré Doué et Khvicha Kvaratskhelia sont tous les deux forfaits jusqu\'à la fin de la saison après une rupture des ligaments croisés, prouve que le PSG a enfin la profondeur d\'effectif et la discipline financière pour encaisser deux blessures majeures sans céder à la panique, peu importe que le club défende sa couronne de champion d\'Europe avec deux de ses meilleurs attaquants à l\'infirmerie jusqu\'en mai.',
+    pour: 47,
+    answers: {
+      passionne: 'Deux ligaments croisés en un mois et Luis Enrique garde son sang-froid plutôt que de se ruer sur le chéquier : c\'est exactement ce qui distingue un club construit pour durer d\'un club qui achète en panique à chaque pépin physique.',
+      objectif: 'Kvaratskhelia s\'est rompu les ligaments croisés le 20 octobre contre le Barça (victoire 4-2 en Ligue des champions), Doué quelques semaines plus tard contre Nice : deux forfaits jusqu\'à la fin de la saison, zéro renfort annoncé par le PSG pour janvier à ce stade.',
+      dubitatif: 'Le mercato d\'hiver n\'ouvre qu\'en janvier et rien n\'est encore acté officiellement : avant de juger la ligne de Luis Enrique, autant attendre de voir si le club la tient vraiment une fois la fenêtre ouverte.',
+      nuance: 'Que l\'effectif parisien ait la densité pour digérer deux absences de longue durée, les derniers résultats le confirment plutôt ; mais refuser tout renfort quand on défend un titre européen avec deux ailiers de pointe rincés par le même type de blessure, ça reste un vrai pari.',
+      nostalgique: 'Avant, un club qui perdait deux titulaires sur rupture des ligaments croisés dégainait le chéquier dans la semaine ; aujourd\'hui le PSG transforme sa sobriété hivernale en argument marketing et plus personne ne s\'étonne qu\'il ne recrute pas.',
+      provocateur: 'Prochaine étape logique pour Luis Enrique : annoncer qu\'il n\'aura besoin de personne non plus si Hakimi, Marquinhos et Donnarumma se déchirent tous les ligaments avant Noël, tant que le discours sur le mental tient la route.',
+    },
+  },
+  {
     id: 'zidane-qualification-quarts-ligue-nations-defaite-italie-2026-11-28',
     date: '2026-11-28',
     cat: 'Équipe de France',
