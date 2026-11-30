@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'ol-monaco-vol-arbitral-nartey-but-refuse-2026-11-30',
+    date: '2026-11-30',
+    cat: 'Ligue 1',
+    text: 'Le fait que Matthieu Louis-Jean, directeur sportif de l\'OL, dénonce « un vol » après l\'annulation sur VAR en toute fin de match d\'un but égalisateur de Noah Nartey pour une main de Tagliafico, lors de la défaite 3-1 de Lyon face à Monaco au Groupama Stadium, prouve que l\'arbitrage vidéo plombe le podium de Ligue 1 au pire moment de la saison, peu importe que les Gones, menés 1-0 par leur propre but de Nakamura, aient aussi craqué tout seuls en encaissant trois buts dont celui du break signé Balogun en toute fin de match, sans la moindre intervention arbitrale.',
+    pour: 48,
+    answers: {
+      passionne: 'Un but égalisateur refusé en fin de match pour une main sortie de nulle part, et en plus une autre main de Sané jamais sifflée avant : Brisard a littéralement volé un point au podium de Ligue 1, et tout le monde fait semblant de ne pas le voir.',
+      objectif: 'Nakamura ouvre le score à la 15e pour Lyon, Monaco renverse la vapeur et plante son 3e but par Balogun en 90+10 ; entre les deux, le but égalisateur de Nartey est annulé en 90+1 pour une main de Tagliafico validée par la VAR.',
+      dubitatif: 'Aucun rapport officiel de la commission d\'arbitrage n\'a encore tranché sur ce bras de Tagliafico : avant de crier au vol, autant attendre l\'analyse complète de la séquence plutôt que la version à chaud de l\'OL.',
+      nuance: 'Que la main de Tagliafico soit discutable et mérite d\'être réexaminée, personne ne le conteste vraiment ; mais encaisser trois buts à domicile en étant mené au score une seule fois sur l\'ensemble du match, ça n\'a rien à voir avec l\'arbitrage.',
+      nostalgique: 'Avant la VAR, une main litigieuse en fin de match restait un sujet de bistrot le lendemain ; aujourd\'hui c\'est une conférence de presse officielle du directeur sportif pour réclamer justice en direct.',
+      provocateur: 'Prochaine étape logique pour l\'OL : demander à rejouer uniquement les cinq dernières minutes du match, pendant que Monaco garde ses trois buts déjà marqués dans la poche.',
+    },
+  },
+  {
     id: 'zidane-qualification-quarts-ligue-nations-defaite-italie-2026-11-28',
     date: '2026-11-28',
     cat: 'Équipe de France',
