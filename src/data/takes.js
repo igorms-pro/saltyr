@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'om-huis-clos-uefa-violences-levski-sofia-2026-12-01',
+    date: '2026-12-01',
+    cat: 'Clubs',
+    text: 'Le fait que l\'UEFA impose à l\'OM un huis clos total au Vélodrome pour la réception du Celta Vigo en Ligue Europa, quatre jours seulement après les graves affrontements du 26 novembre avec les supporters du Levski Sofia qui ont fait onze blessés bulgares et ouvert une enquête pour tentative d\'homicide volontaire à Sofia, prouve que le club recevant doit toujours payer pour la sécurité de son stade quoi qu\'il se passe dans les travées, peu importe que le parquet de Marseille enquête aussi sur des saluts nazis et des provocations venues du camp bulgare et que Bruno Genesio ait déjà annoncé qu\'il accepterait la sanction.',
+    pour: 44,
+    answers: {
+      passionne: 'Troisième sanction de la saison après l\'amende pour l\'Olympiakos et la tribune sud fermée en Ligue des champions : l\'OM paye enfin le prix de son incapacité chronique à sécuriser le Vélodrome, tant pis pour les abonnés sages privés de Celta Vigo.',
+      objectif: '26 novembre : affrontements au Vélodrome avant OM-Levski Sofia, onze Bulgares blessés selon Sofia et enquête pour tentative d\'homicide volontaire côté bulgare ; 30 novembre : huis clos total décrété par l\'UEFA pour OM-Celta Vigo du 10 décembre.',
+      dubitatif: 'Huis clos annoncé "à titre provisoire" et enquêtes UEFA, françaises et bulgares toutes encore en cours : avant de crier à l\'injustice ou à la sanction méritée, autant attendre les conclusions sur qui a réellement déclenché les coups.',
+      nuance: 'Que le club recevant porte la responsabilité de la sécurité de son stade, c\'est la règle UEFA et elle a du sens ; mais punir tous les abonnés du Vélodrome alors que le parquet vise aussi des saluts nazis venus du camp bulgare, ça mélange aussi deux fautes très différentes.',
+      nostalgique: 'Avant, un déplacement européen au Vélodrome c\'était juste un chaudron qui faisait peur aux adversaires ; aujourd\'hui c\'est onze blessés, une enquête pour tentative d\'homicide et un stade vide pour les supporters qui n\'ont rien fait.',
+      provocateur: 'Prochaine étape logique pour l\'UEFA : faire jouer l\'OM à huis clos jusqu\'à la fin de la saison, au moins plus personne ne pourra se battre dans les tribunes du Vélodrome.',
+    },
+  },
+  {
     id: 'zidane-qualification-quarts-ligue-nations-defaite-italie-2026-11-28',
     date: '2026-11-28',
     cat: 'Équipe de France',
