@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'psg-luis-enrique-refuse-mercato-doue-kvaratskhelia-2026-12-02',
+    date: '2026-12-02',
+    cat: 'Mercato',
+    text: 'Le fait que Luis Enrique continue de refuser tout renfort hivernal pour pallier les ruptures des ligaments croisés de Kvaratskhelia et Doué, deux attaquants out jusqu\'à la fin de la saison, et préfère miser sur son effectif actuel après la victoire 2-0 contre Lorient qui installe le PSG six points devant au classement, prouve qu\'un entraîneur doit garder sa ligne sportive même en pleine hémorragie à des postes clés plutôt que céder à la panique du marché des transferts, peu importe que la direction parisienne pousserait en coulisses pour accélérer sur un ailier dès janvier et que viser à la fois la Ligue des champions et le Mondial des clubs sans la moindre rotation offensive de qualité soit un pari à très haut risque.',
+    pour: 46,
+    answers: {
+      passionne: 'Doué et Kvaratskhelia sur la touche jusqu\'en mai, et Luis Enrique qui refuse quand même de bouger sur le mercato : ça s\'appelle avoir des convictions, pas de la panique, et ça prouve que ce groupe n\'a besoin de personne pour rester leader.',
+      objectif: 'Rupture des ligaments croisés pour Kvaratskhelia contre Barcelone, puis pour Doué à Nice le 21 novembre : les deux seront absents jusqu\'à la fin de la saison. Depuis, le PSG a enchaîné un 3-2 à Nice, un 2-2 contre la Roma puis un 2-0 contre Lorient, avec six points d\'avance en tête de la Ligue 1.',
+      dubitatif: 'Le mercato d\'hiver n\'ouvre que dans un mois et aucune cible n\'est officiellement confirmée côté parisien : avant de parler de pari réussi ou de danger, autant attendre de voir si Luis Enrique tient vraiment sa ligne jusqu\'en janvier.',
+      nuance: 'Que Luis Enrique veuille préserver l\'identité et l\'équilibre du vestiaire se comprend, mais perdre deux ailiers titulaires sur ligaments croisés la même saison et ne rien renforcer, c\'est aussi jouer l\'intégralité d\'une saison à quitte ou double sur une seule ligne offensive.',
+      nostalgique: 'Avant, perdre deux titulaires offensifs sur blessure grave obligeait n\'importe quel club à se renforcer en urgence ; aujourd\'hui le PSG a un effectif si large qu\'un entraîneur peut se permettre de dire non au mercato en pleine hécatombe.',
+      provocateur: 'Prochaine étape logique pour Luis Enrique : refuser aussi l\'infirmerie, comme ça Kvaratskhelia et Doué pourront rejouer sur la seule force de la philosophie du club.',
+    },
+  },
+  {
     id: 'om-huis-clos-uefa-violences-levski-sofia-2026-12-01',
     date: '2026-12-01',
     cat: 'Clubs',
