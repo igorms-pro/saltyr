@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'aulas-pression-titre-mondial-bleues-2026-12-03',
+    date: '2026-12-03',
+    cat: 'Équipe de France',
+    text: 'Le fait que Jean-Michel Aulas, vice-président de la FFF, fixe en pleine interview à L\'Équipe la victoire finale de la Coupe du monde 2027 comme seul objectif acceptable pour les Bleues et prévienne qu\'il n\'abandonnera pas cette équipe tant qu\'elle n\'aura pas décroché un vrai titre, mettant au passage une pression publique sur un sélectionneur Laurent Bonadei dont il qualifie lui-même la relation avec lui de fragile, prouve que viser directement le sommet est la seule méthode pour faire enfin progresser le football féminin français, peu importe que les Bleues n\'aient atteint les quarts de finale que deux fois depuis 2011 et que casser son propre sélectionneur sept mois avant le Mondial au Brésil soit un sacré pari pour une équipe qui n\'a jamais été aussi proche de passer un palier.',
+    pour: 48,
+    answers: {
+      passionne: 'Aulas a raison : à force de se satisfaire d\'un quart de finale tous les dix ans, les Bleues n\'ont jamais appris à viser le sommet, et ce coup de pression public est exactement ce qu\'il fallait balancer sept mois avant le Mondial.',
+      objectif: 'Quarts de finale atteints seulement deux fois depuis 2011, Mondial au Brésil fixé au 24 juin 2027, relation qualifiée de fragile entre Aulas et Bonadei dans L\'Équipe : les chiffres existent, le titre visé reste encore à construire.',
+      dubitatif: 'Entre l\'interview et le coup d\'envoi au Brésil il reste encore sept mois et aucun match officiel : avant de crier au coup de génie ou à la bombe à retardement, autant attendre de voir comment Bonadei digère la pression sur le terrain.',
+      nuance: 'Qu\'un dirigeant fixe des ambitions claires à une équipe qui progresse, ça se comprend très bien ; mais le faire publiquement sur le dos d\'un sélectionneur déjà fragile, c\'est aussi prendre le risque de casser la dynamique plutôt que de la nourrir.',
+      nostalgique: 'Avant, on se contentait d\'applaudir chaque qualification des Bleues comme une victoire en soi ; aujourd\'hui un vice-président de la FFF exige carrément la Coupe du monde, comme si le chemin parcouru depuis 2011 ne comptait plus pour rien.',
+      provocateur: 'Prochaine étape logique pour Aulas : exiger la Coupe du monde féminine ET la Ligue des champions de l\'OL la même année, histoire de voir lequel des deux projets craque en premier.',
+    },
+  },
+  {
     id: 'psg-luis-enrique-refuse-mercato-doue-kvaratskhelia-2026-12-02',
     date: '2026-12-02',
     cat: 'Mercato',
