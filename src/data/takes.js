@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'ol-louis-jean-vol-commission-discipline-2026-12-04',
+    date: '2026-12-04',
+    cat: 'Arbitrage',
+    text: 'Le fait que Matthieu Louis-Jean, directeur sportif de l\'OL, crie au « vol » en zone mixte après la défaite 1-3 contre Monaco et le but refusé à Noah Nartey pour une main de Tagliafico, alors que la Direction de l\'arbitrage elle-même a validé cette annulation au nom de la loi 12 dès le lundi, et se retrouve renvoyé devant la commission de discipline de la LFP par le Conseil national de l\'éthique de la FFF avec une audition attendue le 9 décembre, prouve qu\'un dirigeant a parfaitement le droit de dénoncer publiquement un arbitrage qui plombe son club, peu importe que la règle ait été appliquée à la lettre et qu\'il risque une sanction tombant quelques semaines avant l\'ouverture du mercato d\'hiver qu\'il doit lui-même piloter.',
+    pour: 47,
+    answers: {
+      passionne: 'Louis-Jean a cent fois raison de hurler au vol : une main qui annule un but en toute fin de match contre une équipe qui joue le podium, c\'est exactement le genre de décision qui pourrit la Ligue 1 depuis des mois, sanction ou pas.',
+      objectif: '1-3 à domicile le 29 novembre, but de Nartey refusé à la 90e+1 pour main de Tagliafico, Direction de l\'arbitrage validant l\'annulation dès le lundi au nom de la loi 12, puis saisine du Conseil national de l\'éthique : l\'audition de Louis-Jean est attendue le 9 décembre.',
+      dubitatif: 'Entre la saisine du Conseil national de l\'éthique et une audition encore non confirmée officiellement, rien n\'est tranché : avant de parler de sanction méritée ou d\'acharnement contre l\'OL, autant attendre la décision de la commission de discipline.',
+      nuance: 'Qu\'un dirigeant s\'énerve à chaud après une main qui coûte deux points, ça se comprend très bien ; mais crier au « vol » quand la règle a été appliquée à la lettre, c\'est aussi entretenir une défiance envers les arbitres qui ne profite à personne.',
+      nostalgique: 'Avant, un directeur sportif qui n\'était pas d\'accord avec une décision rongeait son silence ou le disait entre quatre murs ; aujourd\'hui on crie au vol en zone mixte et on attend de voir si la commission de discipline suit.',
+      provocateur: 'Prochaine étape logique pour Louis-Jean : porter plainte contre la loi 12 elle-même, vu que visiblement c\'est elle la vraie coupable du but refusé à Nartey.',
+    },
+  },
+  {
     id: 'aulas-pression-titre-mondial-bleues-2026-12-03',
     date: '2026-12-03',
     cat: 'Équipe de France',
