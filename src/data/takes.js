@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'om-dncg-retrait-points-2026-12-05',
+    date: '2026-12-05',
+    cat: 'Règlement',
+    text: 'Le fait que l\'OM doive passer devant la DNCG à la mi-décembre pour une audition en deux temps, une partie disciplinaire visant le président Stéphane Richard et le directeur général Alban Juster sur les engagements tenus depuis l\'été, puis l\'examen du budget révisé jusqu\'au 30 juin 2027, avec une masse salariale toujours au-dessus du seuil exigé et jusqu\'à trois points de retrait possibles à la clé, prouve que la DNCG doit sanctionner sans faiblir même en pleine lutte pour l\'Europe, peu importe que ce retrait de points puisse coûter à Marseille la place sur le podium construite depuis l\'été et relancer le sentiment d\'un traitement à deux vitesses face à des clubs autrement plus endettés.',
+    pour: 49,
+    answers: {
+      passionne: 'Si l\'OM n\'a pas réussi à faire rentrer sa masse salariale dans les clous, c\'est tant pis pour l\'OM : la DNCG n\'a pas à faire de cadeau à un podium construit sur une gestion financière encore bancale, retrait de points ou pas.',
+      objectif: 'Audition en deux temps prévue mi-décembre : partie disciplinaire sur Richard et Juster concernant les engagements de l\'été, puis examen du budget révisé jusqu\'au 30 juin 2027. Masse salariale toujours au-dessus du seuil exigé, sanction pouvant aller de l\'amende au retrait d\'un à trois points.',
+      dubitatif: 'Entre la date encore non confirmée officiellement et une fourchette de sanctions qui va de la simple amende au retrait de points, impossible de savoir ce qui attend vraiment l\'OM : autant attendre la décision de la commission avant de s\'enflammer.',
+      nuance: 'Qu\'une DNCG applique les mêmes règles à tous les clubs se comprend très bien ; mais sanctionner par un retrait de points en pleine lutte pour l\'Europe, alors que d\'autres clubs bien plus endettés s\'en sortent à coups d\'amendes, c\'est aussi nourrir le sentiment d\'un traitement à deux vitesses.',
+      nostalgique: 'Avant, un club qui dérapait financièrement payait une amende et tout le monde passait à autre chose ; aujourd\'hui on brandit un retrait de points possible en pleine course au podium, comme si la DNCG avait soudain décidé de faire un exemple.',
+      provocateur: 'Prochaine étape logique pour la DNCG : retirer les points directement sur le terrain à la mi-temps, histoire que Longoria puisse négocier ça aussi avec l\'arbitre.',
+    },
+  },
+  {
     id: 'ol-louis-jean-vol-commission-discipline-2026-12-04',
     date: '2026-12-04',
     cat: 'Arbitrage',
