@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'rennes-licenciement-haise-faute-grave-2026-12-06',
+    date: '2026-12-06',
+    cat: 'Clubs',
+    text: 'Le fait que le Stade Rennais mette à pied Franck Haise au lendemain de la défaite 3-1 à Nimègue en Ligue Europa et ouvre contre lui et deux de ses adjoints une procédure pour faute grave alors qu\'il lui restait dix-neuf mois de contrat jusqu\'en juin 2028, exactement le même schéma utilisé un an plus tôt contre son prédécesseur Habib Beye qui réclame toujours devant la LFP l\'équivalent de dix-huit mois de salaire, prouve que des dirigeants ont parfaitement le droit d\'utiliser tous les leviers juridiques disponibles pour se séparer sans indemnités d\'un entraîneur qui a mené le club dans le mur, peu importe que l\'intérim assuré par le staff de la réserve ait déjà perdu 3-2 à Toulouse dans la foulée, qu\'aucun successeur ne soit trouvé neuf jours après le limogeage, et que ce schéma répété deux fois en un an fasse de Rennes un habitué des tribunaux prud\'homaux du football français.',
+    pour: 45,
+    answers: {
+      passionne: 'Un entraîneur qui perd à Nimègue avec dix-neuf mois de salaire garanti et qui plombe le club depuis des mois, ça ne mérite aucune indemnité de départ : la faute grave économise des millions à des dirigeants qui n\'ont pas à payer le prix de ses résultats catastrophiques.',
+      objectif: '27 novembre : défaite 3-1 à Nimègue en Ligue Europa, mise à pied immédiate de Haise et deux adjoints, procédure pour faute grave engagée avec dix-neuf mois de contrat restants jusqu\'en juin 2028. Intérim Tambouret battu 3-2 à Toulouse le 29 novembre. Même procédure déjà utilisée contre Habib Beye, qui réclame encore dix-huit mois de salaire devant la LFP.',
+      dubitatif: 'Tant que la LFP n\'a pas tranché sur le dossier Beye, et qu\'aucune commission ne s\'est penchée sur celui de Haise, personne n\'a gagné cette bataille juridique : autant attendre les décisions avant de crier à l\'abus ou à la gestion rigoureuse.',
+      nuance: 'Que des dirigeants veuillent se séparer d\'un entraîneur qui perd en Europa et plombe la dynamique du club se comprend très bien ; mais répéter deux fois en un an la même manœuvre pour échapper aux indemnités, ça ressemble aussi davantage à une stratégie de gestion RH qu\'à une décision purement sportive.',
+      nostalgique: 'Avant, un club qui virait son coach payait sa clause et tout le monde passait à autre chose ; à Rennes aujourd\'hui on monte un dossier pour faute grave comme devant les prud\'hommes, et c\'est l\'identité même du club qui part en lambeaux entre Beye et Haise.',
+      provocateur: 'Prochaine étape logique pour Rennes : licencier le futur successeur de Haise pour faute grave avant même son premier entraînement, histoire de gagner du temps sur les indemnités.',
+    },
+  },
+  {
     id: 'om-dncg-retrait-points-2026-12-05',
     date: '2026-12-05',
     cat: 'Règlement',
