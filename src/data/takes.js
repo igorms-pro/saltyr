@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'psg-domination-dix-victoires-neuf-points-2026-12-07',
+    date: '2026-12-07',
+    cat: 'Ligue 1',
+    text: 'Le fait que le PSG enchaîne une dixième victoire de rang en Ligue 1 en s\'imposant 2-0 à Toulouse pour ouvrir la 13e journée, avec désormais neuf points d\'avance provisoires sur ses poursuivants avant même la mi-saison, prouve que cette domination écrasante est une fierté pour le football français qui aligne enfin un champion capable de rivaliser avec toute l\'Europe, peu importe que la Ligue 1 soit déjà pliée début décembre et que plus personne n\'ait vraiment de raison de suivre le championnat avant le printemps.',
+    pour: 47,
+    answers: {
+      passionne: 'Neuf points d\'avance avant la mi-saison et une équipe qui ne perd plus jamais, c\'est exactement ce que le foot français attendait depuis des années : un phénomène capable d\'écraser l\'Europe entière, tant pis pour le suspense national.',
+      objectif: '4 décembre, ouverture de la 13e journée : victoire 2-0 à Toulouse, dixième succès consécutif en Ligue 1, neuf points d\'avance provisoires sur le deuxième avant la mi-saison.',
+      dubitatif: 'Neuf points en décembre, ça s\'est déjà vu fondre en quelques semaines sur une mauvaise série : avant de parler de titre plié, autant attendre que le PSG trébuche une fois sur un terrain compliqué.',
+      nuance: 'Que le PSG rassure en dominant comme ça pour ses ambitions européennes se comprend très bien ; mais que plus personne ne puisse rêver du titre dès début décembre, ça vide aussi le championnat de son sel pour les seize autres clubs.',
+      nostalgique: 'Avant, en décembre, on se demandait encore qui allait finir champion de Ligue 1 ; aujourd\'hui on le sait dès la 13e journée, et le suspense national est mort depuis belle lurette.',
+      provocateur: 'Prochaine étape logique pour la LFP : distribuer direct le trophée en janvier et jouer les journées restantes juste pour le folklore.',
+    },
+  },
+  {
     id: 'rennes-licenciement-haise-faute-grave-2026-12-06',
     date: '2026-12-06',
     cat: 'Clubs',
