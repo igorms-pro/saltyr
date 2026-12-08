@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'rennes-tambouret-interim-prolongation-2026-12-08',
+    date: '2026-12-08',
+    cat: 'Clubs',
+    text: 'Le fait que le Stade Rennais penche désormais pour prolonger l\'intérim de Sébastien Tambouret après le succès fou 4-3 contre Brest au Roazhon Park, neuf jours seulement après avoir viré Franck Haise et vu cet intérimaire perdre 3-2 à Toulouse pour ses débuts, plutôt que de foncer sur un nom confirmé comme Walid Regragui ou Thiago Motta toujours cités dans la short-list bretonne, prouve qu\'un promu de l\'intérieur qui fait respirer le Roazhon Park mérite sa chance avant d\'aller chercher plus cher ailleurs, peu importe qu\'un seul match à sept buts ne prouve rien sur la durée d\'une saison et que Rennes risque de se retrouver sans véritable projet si l\'euphorie retombe aussi vite qu\'elle est montée.',
+    pour: 48,
+    answers: {
+      passionne: 'Un intérimaire qui fait trembler les filets quatre fois et qui redonne le sourire au Roazhon Park neuf jours après le limogeage de Haise a largement gagné sa place : aller chercher un nom ronflant et cher pour risquer de tout casser serait une erreur monumentale.',
+      objectif: '29 novembre : défaite 3-2 à Toulouse pour les débuts de Sébastien Tambouret. 6 décembre : victoire 4-3 contre Brest au Roazhon Park. Walid Regragui et Thiago Motta restent cités dans la short-list de la direction bretonne.',
+      dubitatif: 'Entre une défaite à Toulouse et une victoire à sept buts contre Brest, Tambouret n\'a disputé que deux matchs : avant de parler de prolongation ou de simple parenthèse, autant attendre quelques journées de plus pour voir si ça tient.',
+      nuance: 'Que Tambouret ait redonné de l\'allant à une équipe sous le choc du limogeage de Haise se comprend très bien ; mais vouloir resigner tout un projet sur un seul scénario à bascule à 4-3, c\'est aussi prendre le risque de confondre un sursaut émotionnel avec un vrai redressement sportif.',
+      nostalgique: 'Avant, un club dans la tempête allait chercher un entraîneur capable de tenir toute une saison, pas un intérimaire porté par un seul match fou ; à Rennes aujourd\'hui, un 4-3 suffit à faire vaciller toute la stratégie de recrutement.',
+      provocateur: 'Prochaine étape logique pour Rennes : nommer Tambouret entraîneur à vie direct après ce 4-3, et rappeler Haise la saison prochaine si jamais ça retombe à 0-3.',
+    },
+  },
+  {
     id: 'psg-domination-dix-victoires-neuf-points-2026-12-07',
     date: '2026-12-07',
     cat: 'Ligue 1',
