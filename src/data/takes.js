@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'ol-louis-jean-regret-avant-audition-2026-12-09',
+    date: '2026-12-09',
+    cat: 'Arbitrage',
+    text: 'Le fait que Matthieu Louis-Jean, directeur sportif de l\'OL convoqué ce 9 décembre devant la commission de discipline de la LFP pour avoir crié au « vol » en zone mixte après le but refusé à Nartey contre Monaco, fasse savoir par la voix du club qu\'il regrette désormais ce mot, pile la semaine de son audition et à quelques semaines d\'ouvrir lui-même le mercato hivernal lyonnais, prouve qu\'un dirigeant qui reconnaît son excès de langage avant de passer devant ses juges doit logiquement bénéficier d\'une sanction allégée, peu importe que ce repentir arrive opportunément la semaine du verdict et ressemble furieusement à un calcul pour sauver sa place au moment précis où le club a le plus besoin de lui sur le marché des transferts.',
+    pour: 47,
+    answers: {
+      passionne: 'Louis-Jean a eu cent fois raison de s\'énerver sur le coup, et le fait qu\'il reconnaisse aujourd\'hui son excès de langage avant son audition doit jouer en sa faveur : un dirigeant sincère qui regrette, ça vaut largement mieux qu\'un robot qui ne s\'excuse jamais de rien.',
+      objectif: '29 novembre : défaite 1-3 à domicile contre Monaco, but de Nartey refusé pour main de Tagliafico, annulation validée par la Direction de l\'arbitrage. Saisine du Conseil national de l\'éthique de la FFF. Audition de Matthieu Louis-Jean devant la commission de discipline de la LFP fixée au 9 décembre, sanction possible allant de l\'amende à la suspension.',
+      dubitatif: 'Entre un regret annoncé par communiqué et une audition qui n\'a pas encore rendu son verdict, impossible de savoir si la commission de discipline sera sensible à ce mea culpa ou tranchera sans indulgence : autant attendre la décision avant de crier à la manœuvre ou à la sincérité.',
+      nuance: 'Que Louis-Jean regrette aujourd\'hui un mot lancé à chaud après un but refusé en fin de match se comprend très bien ; mais que cette prise de conscience tombe précisément la semaine de son audition et juste avant le mercato qu\'il doit piloter, ça laisse aussi planer le doute sur la part de calcul dans cette contrition soudaine.',
+      nostalgique: 'Avant, un dirigeant qui s\'énervait en zone mixte assumait ses mots jusqu\'au bout, pour le meilleur ou pour le pire ; aujourd\'hui on regrette ses propos par communiqué dès que la commission de discipline pointe le bout du nez, et c\'est toute la spontanéité de l\'après-match qui part en fumée.',
+      provocateur: 'Prochaine étape logique pour Louis-Jean : plaider la main involontaire devant la commission, façon Tagliafico, et espérer que ça marche aussi bien pour lui que ça a marché pour l\'arbitre contre l\'OL.',
+    },
+  },
+  {
     id: 'rennes-tambouret-interim-prolongation-2026-12-08',
     date: '2026-12-08',
     cat: 'Clubs',
