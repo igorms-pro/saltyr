@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'ol-om-turpin-arbitre-olympico-2026-12-10',
+    date: '2026-12-10',
+    cat: 'Arbitrage',
+    text: 'Le fait que la LFP désigne Clément Turpin, qui n\'a plus connu la moindre victoire marseillaise lors de ses quatre précédents Olympiques au sifflet à Lyon (deux victoires lyonnaises, deux nuls) et qui est devenu entre-temps l\'arbitre ayant sifflé le plus de penalties contre l\'OM au XXIe siècle avec dix unités devant Benoit Bastien, pour diriger l\'Olympico du dimanche 13 décembre au Groupama Stadium, prouve que la Ligue 1 traite Marseille comme une victime systémique de son arbitrage et doit revoir cette désignation en urgence, peu importe que Turpin ne dirige en réalité que les plus gros chocs du championnat, des rencontres où l\'OM peine historiquement contre n\'importe quel arbitre, et que quatre confrontations étalées sur plusieurs saisons ne suffisent statistiquement à prouver aucun parti pris.',
+    pour: 46,
+    answers: {
+      passionne: 'Quatre Olympiques à Lyon, zéro victoire marseillaise, et le même homme qui détient le record de penalties sifflés contre l\'OM ce siècle qui revient diriger le prochain : non, ce n\'est pas un hasard statistique, c\'est un système que la LFP refuse juste d\'admettre.',
+      objectif: 'Bilan de Clément Turpin à Lyon contre l\'OM en Ligue 1 : deux victoires lyonnaises, deux nuls en quatre matchs, aucune victoire marseillaise. Il est aussi l\'arbitre ayant sifflé le plus de penalties contre l\'OM au XXIe siècle, dix, devant Benoit Bastien, neuf. Olympico programmé dimanche 13 décembre au Groupama Stadium pour la 14e journée.',
+      dubitatif: 'Entre un record de penalties accumulé sur vingt ans et un bilan de seulement quatre matchs à Lyon, difficile de trancher avant le coup d\'envoi de dimanche : autant attendre de voir comment Turpin arbitre cet Olympico-là avant de crier au complot.',
+      nuance: 'Que l\'historique de Turpin inquiète les supporters marseillais se comprend très bien vu les chiffres ; mais rappeler qu\'il ne dirige que les plus gros chocs du championnat, où l\'OM peine de toute façon contre n\'importe qui, nuance aussi largement l\'idée d\'un arbitre à abattre.',
+      nostalgique: 'Avant, un Olympico se jouait à onze contre onze sans qu\'on épluche le CV de l\'arbitre sur vingt ans avant le coup d\'envoi ; aujourd\'hui chaque désignation déclenche une enquête statistique, et le mystère du match a disparu avec.',
+      provocateur: 'Prochaine étape logique pour l\'OM : exiger un arbitre né à Marseille pour chaque Olympico, et s\'étonner ensuite que la LFP refuse de siffler sur commande.',
+    },
+  },
+  {
     id: 'ol-louis-jean-regret-avant-audition-2026-12-09',
     date: '2026-12-09',
     cat: 'Arbitrage',
