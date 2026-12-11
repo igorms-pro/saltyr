@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'coupes-europe-rennes-om-ol-monaco-2026-12-11',
+    date: '2026-12-11',
+    cat: 'Europe',
+    text: 'Le fait que seul le Stade Rennais s\'impose en Coupe d\'Europe ce jeudi 10 décembre, en battant le Dinamo Zagreb 2-1, alors que l\'OM est accroché 1-1 par le Celta Vigo, que l\'OL ne fait que match nul contre l\'Union Saint-Gilloise et que Monaco est tenu en échec 2-2 à Brighton en Conference League, prouve que la Ligue 1 ne vaut plus rien en Coupes d\'Europe dès que le PSG n\'est pas sur la feuille de match, peu importe que les trois clubs engagés en Ligue Europa restent provisoirement dans le top 24 qualificatif et qu\'un jeudi terne à quatre matchs ne suffise pas à démontrer un déclin structurel du football français.',
+    pour: 49,
+    answers: {
+      passionne: 'Un seul club sur quatre qui gagne en Europe un jeudi, c\'est terrifiant pour l\'image du championnat : le foot français vit sur la rente PSG, et le jour où Paris vacille, il ne restera plus personne capable de rivaliser dehors.',
+      objectif: 'Jeudi 10 décembre, 6e journée de phase de ligue : Rennes bat le Dinamo Zagreb 2-1, l\'OM est accroché 1-1 par le Celta Vigo, l\'OL fait match nul contre l\'Union Saint-Gilloise, Monaco est tenu en échec 2-2 à Brighton en Conference League. Les trois clubs engagés en Ligue Europa restent provisoirement dans le top 24 qualificatif.',
+      dubitatif: 'Trois nuls et une seule victoire sur quatre matchs, ça reste trois équipes toujours invaincues ce soir-là : avant de parler de déclin du foot français, autant attendre la fin de la phase de ligue pour voir qui se qualifie vraiment.',
+      nuance: 'Que Rennes soit seul à l\'emporter interroge forcément sur le niveau affiché par l\'OM, l\'OL et Monaco ce jeudi-là ; mais rappeler que les trois restent provisoirement qualifiables nuance largement l\'idée d\'une Ligue 1 hors-sol dès qu\'elle sort des frontières.',
+      nostalgique: 'Avant, un jeudi européen pour les clubs français, c\'était soit la fête soit le drame, jamais quatre résultats aussi ternes en même temps ; aujourd\'hui on se contente de rester dans les clous du classement pour appeler ça une soirée réussie.',
+      provocateur: 'Prochaine étape logique pour la Ligue 1 : réclamer à l\'UEFA un format à 36 qualifiés directs, histoire qu\'un jeudi à trois nuls ressemble encore à une razzia européenne.',
+    },
+  },
+  {
     id: 'ol-om-turpin-arbitre-olympico-2026-12-10',
     date: '2026-12-10',
     cat: 'Arbitrage',
