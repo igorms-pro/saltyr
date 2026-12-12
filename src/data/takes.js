@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'ol-louis-jean-sanction-contredite-lfp-2026-12-12',
+    date: '2026-12-12',
+    cat: 'Arbitrage',
+    text: 'Le fait que la commission de discipline de la LFP se contredise deux fois en vingt-quatre heures sur le cas de Matthieu Louis-Jean — quatre matchs fermes annoncés mercredi 9 décembre, ramenés à deux fermes et deux avec sursis par un communiqué rectificatif, puis rétablis à quatre matchs fermes jeudi 10 décembre — tout en laissant le directeur sportif lyonnais siéger sur le banc dimanche pour l\'Olympico avant que sa peine ne prenne effet le 15 décembre, prouve que la LFP improvise ses verdicts sous la pression plutôt que d\'appliquer un règlement clair, peu importe que la sanction finale reste identique à l\'annonce initiale et cohérente avec les deux précédentes affaires Louis-Jean en un peu plus d\'un an.',
+    pour: 52,
+    answers: {
+      passionne: 'Deux rectificatifs sur une seule sanction en une journée, c\'est juste n\'importe quoi : la commission de discipline ne sait même plus ce qu\'elle décide elle-même, et c\'est la crédibilité de tout le foot français qui en prend un coup.',
+      objectif: 'Chronologie : sanction de quatre matchs fermes annoncée mercredi 9 décembre, ramenée à deux fermes et deux avec sursis par un communiqué rectificatif, puis rétablie à quatre matchs fermes jeudi 10 décembre. Entrée en vigueur mardi 15 décembre, après l\'Olympico du 13. Amende de 3 000 euros. Troisième sanction de Louis-Jean pour des propos sur l\'arbitrage en un peu plus d\'un an.',
+      dubitatif: 'Entre un communiqué corrigé deux fois dans la même journée et une entrée en vigueur qui tombe pile après l\'Olympico, difficile de dire si c\'est de la maladresse administrative ou un calcul assumé : autant attendre un prochain rectificatif avant de trancher.',
+      nuance: 'Que la LFP s\'emmêle dans ses propres communiqués interroge forcément sur son sérieux ; mais que la sanction finale soit identique à l\'annonce du départ et cohérente avec les deux précédentes affaires Louis-Jean nuance largement l\'idée d\'un verdict bidouillé en catimini.',
+      nostalgique: 'Avant, une commission de discipline annonçait une sanction et on n\'en entendait plus parler ; aujourd\'hui il faut un troisième communiqué dans la même semaine pour savoir qui est vraiment suspendu et à partir de quand.',
+      provocateur: 'Prochaine étape logique pour la LFP : annoncer ses sanctions par sondage sur les réseaux sociaux, au moins l\'incohérence sera assumée en direct plutôt que corrigée en douce.',
+    },
+  },
+  {
     id: 'coupes-europe-rennes-om-ol-monaco-2026-12-11',
     date: '2026-12-11',
     cat: 'Europe',
