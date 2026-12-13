@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'ol-vicens-openda-prudence-olympico-2026-12-13',
+    date: '2026-12-13',
+    cat: 'Olympico',
+    text: 'Le fait que Carlos Vicens écarte à nouveau Loïs Openda pour l\'Olympico de ce dimanche soir, après l\'avoir déjà préservé contre Monaco au nom du principe de précaution médicale, alors que Lyon joue là le match le plus important de sa saison face à une OM qui n\'aura pas ces états d\'âme, prouve qu\'un entraîneur qui protège son buteur plutôt que de jouer son va-tout dans un choc pareil n\'a pas la mentalité qu\'exige un Olympico, peu importe que Lyon aligne déjà sept autres absents sur blessure cette saison et qu\'un rechute d\'Openda priverait le club de sa seule vraie solution offensive pour les mois à venir.',
+    pour: 47,
+    answers: {
+      passionne: 'Un Olympico, ça se joue à fond avec ce qu\'on a sur le terrain, pas en gardant son buteur au chaud pour plus tard : si Vicens a peur de perdre Openda, qu\'il assume de perdre le match plutôt que de priver ses joueurs de leur meilleure arme.',
+      objectif: 'Openda forfait après un coup reçu sur une action de penalty refusé contre Monaco (défaite 1-3), déjà pas titularisé ce match-là sur décision de Vicens. Lyon compte aussi sans Mata, Ouédraogo, Morton, Sulc, Duranville, Gomes Rodriguez et Bidstrup pour l\'Olympico de ce dimanche au Groupama Stadium.',
+      dubitatif: 'Entre un entraîneur qui connaît l\'état médical réel de son joueur au jour le jour et des supporters qui jugent sur une seule décision, difficile de trancher sans savoir si Openda aurait vraiment pu tenir quarante-cinq minutes sans rechuter : autant attendre de voir l\'état de l\'infirmerie lyonnaise lundi.',
+      nuance: 'Que Lyon ait besoin d\'Openda à son maximum pour jouer un match pareil se comprend ; mais avec sept autres absents déjà sur blessure cette saison, perdre aussi son seul vrai finisseur pour les six mois restants nuancerait largement l\'intérêt d\'un pari risqué sur un seul soir.',
+      nostalgique: 'Avant, un Olympico se jouait avec les joueurs valides, point final ; aujourd\'hui chaque buteur a son protocole de charge et son rapport du staff médical, et on se demande presque s\'il va encore y avoir onze joueurs sur la feuille de match.',
+      provocateur: 'Prochaine étape pour l\'OL : faire jouer Openda en kinésithérapeute plutôt qu\'en attaquant, au moins ce sera cohérent avec la stratégie de la saison.',
+    },
+  },
+  {
     id: 'ol-louis-jean-sanction-contredite-lfp-2026-12-12',
     date: '2026-12-12',
     cat: 'Arbitrage',
