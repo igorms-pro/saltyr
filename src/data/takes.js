@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'gouiri-penalty-tagliafico-aveu-olympico-2026-12-14',
+    date: '2026-12-14',
+    cat: 'Olympico',
+    text: 'Le fait qu\'Amine Gouiri raconte lui-même au micro de Ligue 1+, après la victoire 2-1 de l\'OM sur la pelouse de l\'OL, avoir repéré Nicolas Tagliafico dans son dos pendant le contrôle de Igor Paixão et être allé chercher sciemment le contact pour obtenir le penalty décisif qu\'il transforme à la 35e minute, prouve qu\'il s\'agit d\'une simulation avouée qui a plombé l\'Olympico lyonnais, peu importe que Clément Turpin ait aussi sanctionné Tagliafico d\'un carton jaune sur l\'action et qu\'un attaquant qui sent un défenseur foncer dans son dos sans se dérober n\'ait rien d\'un tricheur.',
+    pour: 48,
+    answers: {
+      passionne: 'Il l\'avoue lui-même en interview : il a cherché le contact pour piéger l\'arbitre, et ça a marché à la perfection. Un penalty obtenu par calcul plutôt que par une vraie faute subie, ça porte un nom, et ce n\'est pas du talent.',
+      objectif: 'Penalty accordé à la 33e minute pour une faute sur Gouiri, carton jaune pour Tagliafico, transformé par Gouiri à la 35e (1-2 pour l\'OM à la pause). Score final 1-2 au Groupama Stadium, l\'OM reste dauphin du PSG. Gouiri confirme ensuite sur Ligue 1+ avoir anticipé l\'approche de Tagliafico dans son dos.',
+      dubitatif: 'Entre un contact bien réel sifflé par Clément Turpin et confirmé par la VAR, et un attaquant qui raconte après coup avoir "vu venir" le défenseur, difficile de trancher sur la seule interview de Gouiri : autant revoir l\'action ralentie sous plusieurs angles avant de crier à la triche.',
+      nuance: 'Qu\'un buteur exploite intelligemment la position d\'un défenseur lancé dans son dos, c\'est le b.a.-ba du métier d\'avant-centre ; mais le revendiquer ensuite publiquement comme une stratégie assumée change forcément le regard porté sur une faute que l\'arbitre, lui, a sifflée sans hésiter sur le terrain.',
+      nostalgique: 'Avant, un attaquant provoquait son penalty et gardait le secret, laissant planer le doute sur sa malice ; aujourd\'hui il vient l\'expliquer façon tuto en conférence de presse, et le charme du vieux renard rusé a disparu avec sa discrétion.',
+      provocateur: 'Prochaine étape pour Gouiri : vendre une masterclass "comment provoquer un penalty en trois appuis", en partenariat avec l\'OM et dédicacée à tous les défenseurs lyonnais qui tombent dans le panneau.',
+    },
+  },
+  {
     id: 'ol-vicens-openda-prudence-olympico-2026-12-13',
     date: '2026-12-13',
     cat: 'Olympico',
