@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'turpin-audio-molina-arabie-saoudite-2026-12-15',
+    date: '2026-12-15',
+    cat: 'Arbitrage',
+    text: 'Le fait que l\'enregistrement diffusé lundi par le journaliste Romain Molina révèle Benoît Bastien et Philippe Jeanne, les deux patrons de la direction de l\'arbitrage français, accuser à demi-mot Clément Turpin d\'« acheter » certains arbitres en leur offrant des missions lucratives en Arabie saoudite pour s\'attirer leurs faveurs, prouve que l\'arbitrage français carbure aux petits arrangements entre copains plutôt qu\'à l\'impartialité qu\'il est censé incarner, peu importe que ces mots tenus en privé lors d\'un débriefing restent de simples accusations non vérifiées et que ce soit justement Bastien et Jeanne, pas Turpin, qui écopent désormais d\'une procédure disciplinaire pour les avoir prononcés.',
+    pour: 53,
+    answers: {
+      passionne: 'Ça confirme ce que tout le monde soupçonnait depuis des années : les décisions arbitrales ne tombent pas du ciel, elles se négocient dans les coulisses contre un petit voyage all-inclusive en Arabie saoudite. Et on voudrait qu\'on continue à leur faire confiance le week-end ?',
+      objectif: 'Enregistrement diffusé lundi 14 décembre par Romain Molina lors d\'une visioconférence de débriefing. Benoît Bastien et Philippe Jeanne, auteurs des propos visant Clément Turpin, font l\'objet d\'une procédure disciplinaire ouverte par la FFF, qui qualifie leurs mots d\'« inadmissibles ». Clément Turpin n\'a pas réagi publiquement et aucune preuve matérielle de favoritisme n\'a été établie contre lui à ce stade.',
+      dubitatif: 'Entre une accusation lancée par deux collègues qui pensaient ne plus être enregistrés et une preuve réelle de favoritisme dans la désignation des arbitres, il y a un monde : autant attendre que la FFF instruise le dossier plutôt que de condamner Turpin sur une rumeur de vestiaire.',
+      nuance: 'Que des cadres de l\'arbitrage se parlent aussi crûment entre eux sur un collègue interroge forcément sur le climat interne de la DTA ; mais qu\'une parole en l\'air pendant un débriefing vaille preuve de corruption avérée de Turpin relève d\'un raccourci que seule une enquête disciplinaire pourra confirmer ou démentir.',
+      nostalgique: 'Avant, les histoires de magouilles arbitrales se chuchotaient au bar du stade et restaient entre initiés ; aujourd\'hui elles se balancent en audio HD sur les réseaux sociaux, et même la discrétion des petits arrangements a fini par disparaître.',
+      provocateur: 'Prochaine étape pour la DTA : désigner les arbitres aux enchères publiques en Arabie saoudite, au moins la transaction sera transparente et tout le monde saura exactement combien ça coûte.',
+    },
+  },
+  {
     id: 'gouiri-penalty-tagliafico-aveu-olympico-2026-12-14',
     date: '2026-12-14',
     cat: 'Olympico',
