@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'arbitrage-duo-turpin-drouet-om-parisfc-2026-12-16',
+    date: '2026-12-16',
+    cat: 'Arbitrage',
+    text: 'Le fait que les nouveaux extraits de l\'audio Molina révèlent que la direction de l\'arbitrage avait un temps envisagé d\'associer Clément Turpin à Anthony Drouet pour arbitrer OM-Paris FC (défaite marseillaise 2-3), avant d\'y renoncer au motif que les deux hommes « ne s\'entendraient pas forcément bien », prouve que les désignations d\'arbitres pour les grosses affiches de Ligue 1 se décident sur des histoires de bonne ou de mauvaise entente entre collègues plutôt que sur le seul mérite sportif, peu importe que le duo finalement retenu ce soir-là, Nicolas Danos et Benjamin Pages, n\'ait déclenché aucune polémique et que gérer les alchimies d\'une équipe reste la base de n\'importe quel management, arbitrage inclus.',
+    pour: 46,
+    answers: {
+      passionne: 'Même la DTA l\'avoue en coulisses : composer un duo d\'arbitres, c\'est une histoire de bonne entente entre potes, pas de compétence pure. Et après on voudrait qu\'on fasse confiance aux désignations sur les plus grosses affiches ?',
+      objectif: 'Extraits diffusés par Romain Molina : Bastien et Jeanne évoquent, lors du même débriefing, l\'hypothèse d\'un duo Turpin-Drouet pour OM-Paris FC (2-3), écartée en interne pour une question d\'entente entre les deux hommes. Finalement arbitré par un autre tandem (Danos-Pages), ce match n\'a donné lieu à aucune contestation.',
+      dubitatif: 'Entre une hypothèse de duo évoquée à voix haute puis abandonnée et une vraie preuve que les désignations reposent sur le copinage plutôt que le niveau, il y a une marge : tant que la FFF n\'a pas instruit le dossier, difficile de crier au scandale sur une phrase de débriefing.',
+      nuance: 'Que la direction de l\'arbitrage tienne compte de l\'alchimie entre deux arbitres pour une affiche sensible n\'a rien d\'absurde, n\'importe quel coach gère les egos de son vestiaire ; mais que ça sorte dans un contexte où la même direction est déjà accusée de favoritisme sur Turpin, ça change forcément le regard qu\'on porte sur ces petits arrangements internes.',
+      nostalgique: 'Avant, un arbitre et son assistant, c\'était juste le prochain tour du planning, sans psychodrame ; aujourd\'hui on dissèque qui s\'entend avec qui dans le corps arbitral comme un casting de télé-réalité.',
+      provocateur: 'Prochaine étape pour la DTA : un speed-dating entre arbitres avant chaque journée, histoire de constituer les duos sur affinités plutôt que sur compétences, au moins ce sera assumé.',
+    },
+  },
+  {
     id: 'turpin-audio-molina-arabie-saoudite-2026-12-15',
     date: '2026-12-15',
     cat: 'Arbitrage',
