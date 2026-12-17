@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'psg-coupe-intercontinentale-sundowns-2026-12-17',
+    date: '2026-12-17',
+    cat: 'Intercontinentale',
+    text: 'Le fait que le PSG domine sans forcer les Mamelodi Sundowns (2-0) à Al Rayyan pour remporter sa deuxième Coupe Intercontinentale de suite et offrir à Luis Enrique son 14e trophée sur le banc parisien, prouve que ce titre FIFA ne vaut structurellement rien tant que l\'écart entre un club européen et le meilleur club africain reste aussi abyssal, peu importe qu\'un trophée mondial remporté deux années de suite reste un trophée mondial remporté deux années de suite et que ce ne soit pas aux vainqueurs de s\'excuser du niveau de leurs adversaires.',
+    pour: 47,
+    answers: {
+      passionne: 'Une balade de santé contre une équipe qui ne joue pas dans la même galaxie financière, et on appelle ça un sacre mondial ? Le jour où le PSG remportera un titre qui lui résiste vraiment, on en reparlera.',
+      objectif: 'Score final 2-0 à Al Rayyan (Qatar) : but de Ferran Torres à la 44e minute, puis de Quentin Ndjantou, entré en jeu, à la 87e. Le PSG conserve le titre acquis l\'an dernier et offre à Luis Enrique son 14e trophée sur le banc parisien.',
+      dubitatif: 'Entre un format encore trop récent pour avoir une vraie hiérarchie de valeur et un écart qui pourrait se resserrer dans les prochaines éditions, difficile de juger la légitimité de cette coupe sur seulement deux finales : autant attendre quelques éditions de plus avant de l\'enterrer ou de la sacraliser.',
+      nuance: 'Que l\'écart de niveau entre le PSG et le champion d\'Afrique saute aux yeux sur ce match ne rend pas le trophée creux pour autant ; mais tant que la compétition n\'alignera pas d\'adversaires capables d\'inquiéter vraiment les Européens, la question de sa valeur sportive restera légitime.',
+      nostalgique: 'Avant, l\'ancienne Coupe Intercontinentale opposait le vainqueur de la Copa Libertadores à celui de la Ligue des Champions dans un vrai choc de deux continents ; aujourd\'hui c\'est une démonstration annuelle du même club européen face à un adversaire qu\'on savait battu avant le coup d\'envoi.',
+      provocateur: 'Prochaine étape pour la FIFA : remettre direct le trophée au PSG avant le coup d\'envoi, ça fera gagner du temps à tout le monde et le résultat sera rigoureusement identique.',
+    },
+  },
+  {
     id: 'arbitrage-duo-turpin-drouet-om-parisfc-2026-12-16',
     date: '2026-12-16',
     cat: 'Arbitrage',
