@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'turpin-4e-arbitre-lens-psg-2026-12-18',
+    date: '2026-12-18',
+    cat: 'Arbitrage',
+    text: 'Le fait que la FFF suspende à titre conservatoire Benoît Bastien et Philippe Jeanne pour avoir affirmé en interne que Clément Turpin \'achetait\' certains arbitres via des missions rémunérées en Arabie saoudite, tout en laissant ce même Turpin officier comme 4e arbitre sur l\'affiche Lens-PSG quelques jours plus tard, prouve que la fédération punit ceux qui ont parlé plutôt que de clarifier le sort de celui visé par l\'accusation, peu importe qu\'aucune charge n\'ait pour l\'instant été retenue contre Turpin et que le sanctionner sur une simple phrase de débriefing non prouvée serait tout aussi injuste.',
+    pour: 49,
+    answers: {
+      passionne: 'Les deux seuls qui ont osé parler sont virés, et le principal intéressé continue tranquillement d\'officier sur Lens-PSG. La FFF vient de nous montrer très clairement qui elle protège dans cette maison.',
+      objectif: 'Lundi 14 décembre, Romain Molina diffuse un enregistrement où Benoît Bastien et Philippe Jeanne évoquent des missions rémunérées en Arabie saoudite pour expliquer l\'influence de Clément Turpin. La FFF suspend les deux cadres de la DTA à titre conservatoire et ouvre une procédure disciplinaire. Turpin, non sanctionné, est désigné 4e arbitre pour Lens-PSG (J15).',
+      dubitatif: 'Entre une accusation lancée en interne et jamais prouvée et une vraie preuve de favoritisme, il y a encore un monde : tant que l\'enquête n\'a rien établi contre Turpin, le laisser exercer normalement reste la seule position tenable, même si l\'image est forcément mauvaise.',
+      nuance: 'Qu\'on ne puisse pas écarter un arbitre sur une simple accusation non vérifiée se défend très bien sur le plan du droit ; mais la FFF ne peut pas non plus s\'étonner que l\'opinion y voie un deux poids deux mesures tant qu\'elle n\'aura pas instruit le dossier Turpin avec la même rigueur que celui de Bastien et Jeanne.',
+      nostalgique: 'Avant, une désignation arbitrale pour un Lens-PSG ne faisait l\'objet d\'aucun débat public ; aujourd\'hui chaque nom coché sur la feuille de match est passé au tribunal populaire avant même le coup d\'envoi.',
+      provocateur: 'Prochaine étape logique pour la FFF : suspendre tous ceux qui parlent de l\'affaire Turpin, et laisser Turpin lui-même arbitrer sa propre procédure disciplinaire, au moins l\'instruction ira vite.',
+    },
+  },
+  {
     id: 'psg-coupe-intercontinentale-sundowns-2026-12-17',
     date: '2026-12-17',
     cat: 'Intercontinentale',
