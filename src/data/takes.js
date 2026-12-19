@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'dncg-om-retrait-point-2026-12-19',
+    date: '2026-12-19',
+    cat: 'DNCG',
+    text: 'Le fait que la DNCG retire un point à l\'OM avec effet immédiat, jeudi 17 décembre, pour n\'avoir pas tenu ses engagements de masse salariale fixés dès le 26 juin, une sanction en cours de saison restée rarissime jusqu\'ici, prouve que le gendarme financier du foot français ose enfin frapper fort au lieu de distribuer des avertissements sans suite comme à chaque passage précédent, peu importe que l\'OM lui-même juge cette sanction sévère et n\'ait renoncé à faire appel que par crainte d\'écoper d\'une peine encore plus lourde, jusqu\'à trois points de pénalité.',
+    pour: 47,
+    answers: {
+      passionne: 'On retire un point à l\'OM en pleine course au podium pendant qu\'ailleurs des clubs bien plus riches continuent de jongler avec leurs comptes sans jamais perdre une seule unité au classement. Deux poids deux mesures, et ça tombe toujours sur le même club.',
+      objectif: 'Jeudi 17 décembre : la DNCG sanctionne l\'OM d\'un retrait d\'un point avec effet immédiat pour non-respect des engagements de masse salariale fixés le 26 juin. Le club passe de 27 à 26 points mais conserve sa 2e place de Ligue 1. L\'OM juge la sanction sévère mais renonce à faire appel, par crainte d\'une peine plus lourde, jusqu\'à trois points.',
+      dubitatif: 'Entre un club qui dit accepter la sanction et un club qui a surtout calculé le risque d\'un pire scénario en appel, difficile de savoir ce que l\'OM pense vraiment de ce verdict : le vrai test, ce sera sa gestion du mercato de janvier sous cette contrainte.',
+      nuance: 'Que la DNCG fasse enfin respecter des engagements pris en juin après des années de simples mises en garde a du sens pour sa crédibilité ; mais tant que d\'autres clubs aux comptes tout aussi fragiles repartent avec un rappel à l\'ordre, l\'OM aura de bonnes raisons de crier à l\'arbitraire.',
+      nostalgique: 'Avant, un passage devant la DNCG se terminait presque toujours par un avertissement et tout le monde repartait tranquille pour la saison suivante ; aujourd\'hui un point s\'envole en plein mois de décembre et plus personne n\'est à l\'abri.',
+      provocateur: 'Prochaine étape logique pour la DNCG : facturer directement le point en euros, au moins l\'OM saura à l\'avance combien lui coûte chaque ligne de bilan mal tenue.',
+    },
+  },
+  {
     id: 'turpin-4e-arbitre-lens-psg-2026-12-18',
     date: '2026-12-18',
     cat: 'Arbitrage',
