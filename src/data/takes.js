@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'perrin-nantes-versailles-coupe-france-2026-12-20',
+    date: '2026-12-20',
+    cat: 'Coupe de France',
+    text: 'Le fait que le capitaine du FC Nantes Lucas Perrin déclare lui-même au micro, vendredi 18 décembre après l\'élimination 3-0 à Versailles (Ligue 3) en 32es de finale de Coupe de France, que dans la prestation collective « tout est à jeter » et qu\'il évoque du bout des lèvres un possible état d\'esprit de vacances chez son groupe, prouve qu\'il a eu le cran d\'assumer en public une humiliation plutôt que de la noyer dans la langue de bois habituelle, peu importe que ces mots jettent du même coup ses propres coéquipiers en pâture aux supporters, qui réclament désormais une sanction et carrément son départ pour avoir sali le vestiaire sur la place publique.',
+    pour: 51,
+    answers: {
+      passionne: 'Il a dit tout haut ce que tout Nantes pensait tout bas devant cette honte à Versailles : cette équipe a joué comme si elle était déjà en vacances. Merci capitaine, au moins un qui respecte les supporters au lieu de débiter des éléments de langage creux.',
+      objectif: 'Vendredi 18 décembre, Stade Charléty : Versailles (Ligue 3) élimine Nantes (Ligue 2) 3-0 en 32es de finale de Coupe de France. Nantes est mené 2-0 à la pause, Cédric Odzoumo ouvrant le score dès la 11e minute après une erreur de Frédéric Guilbert ; un csc de Maxime Dupé scelle le score. Capitaine du soir, Lucas Perrin déclare après le match que « dans ce qu\'on a fait, tout est à jeter ».',
+      dubitatif: 'Entre un coup de sang à chaud devant les caméras et une vraie remise en question qui changera quelque chose au prochain match de championnat, il y a un monde : on en reparle dans trois rencontres pour voir si les mots de Perrin ont servi à autre chose qu\'à faire le buzz du soir.',
+      nuance: 'Qu\'un capitaine assume publiquement une contre-performance collective plutôt que de se réfugier derrière des éléments de langage a quelque chose de sain pour la suite ; mais suggérer que son groupe a joué avec un état d\'esprit de vacances sans nommer personne, c\'est aussi faire porter le chapeau à tout le monde sans jamais l\'assumer soi-même.',
+      nostalgique: 'Avant, un capitaine encaissait une sortie de Coupe en conférence de presse avec deux ou trois phrases toutes faites et l\'histoire s\'arrêtait là le lendemain ; aujourd\'hui le moindre mot un peu cash déclenche une chasse aux sorcières et une pétition pour son départ.',
+      provocateur: 'Prochaine étape pour Perrin : convoquer lui-même la commission de discipline du club et rédiger sa propre lettre de départ, ça lui évitera d\'attendre que les supporters s\'en chargent à sa place.',
+    },
+  },
+  {
     id: 'dncg-om-retrait-point-2026-12-19',
     date: '2026-12-19',
     cat: 'DNCG',
