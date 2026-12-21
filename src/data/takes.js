@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'om-uefa-tas-levski-huis-clos-2026-12-21',
+    date: '2026-12-21',
+    cat: 'Europa League',
+    text: 'Le fait que l\'OM, condamné vendredi 18 décembre par l\'UEFA à jouer à huis clos en Ligue Europa jusqu\'à la fin de la saison et menacé d\'une exclusion européenne avec sursis après les débordements de ses propres supporters contre le Levski Sofia le 26 novembre, saisisse aussitôt le TAS en qualifiant la sanction d\'« inacceptable », prouve que le club préfère contester sur le terrain juridique plutôt que de regarder enfin en face les dérives récurrentes de ses tribunes, peu importe que la sévérité de cette sanction UEFA, comparée à des précédents bien plus cléments pour d\'autres clubs européens, donne de bonnes raisons de crier à l\'arbitraire.',
+    pour: 47,
+    answers: {
+      passionne: 'Encore une fois c\'est l\'OM qui trinque pendant que d\'autres clubs européens enchaînent les incidents sans jamais écoper d\'un huis clos total sur toute une saison. L\'UEFA a trouvé son bouc émissaire, et ça commence à bien faire.',
+      objectif: 'Vendredi 18 décembre, l\'UEFA sanctionne l\'OM pour les incidents du 26 novembre contre le Levski Sofia : huis clos sur tous ses matches européens à domicile jusqu\'à la fin de la saison 2026-2027, interdiction de vente de billets pour les déplacements en Ligue Europa, amende de 200 000 € et exclusion européenne avec sursis de deux ans. Le club annonce un recours devant le TAS.',
+      dubitatif: 'Entre un appel qui fait tomber la sanction et une peine confirmée telle quelle, il y a un monde : tant que le TAS n\'a pas tranché, impossible de savoir si l\'OM jouera ses matches de printemps devant son public ou dans un Vélodrome vide.',
+      nuance: 'Que l\'UEFA sanctionne fermement des débordements en tribune a du sens pour protéger les supporters adverses ; mais que la peine tombe aussi lourdement sur l\'OM sans qu\'on sache si d\'autres clubs touchés par des incidents comparables ont écopé d\'une sanction équivalente pose une vraie question d\'équité.',
+      nostalgique: 'Avant, un débordement en tribune valait une amende et un rappel à l\'ordre discret réglé en coulisses ; aujourd\'hui un seul soir de chaos à l\'extérieur peut coûter une saison entière de huis clos à son propre club.',
+      provocateur: 'Prochaine étape logique pour l\'UEFA : faire jouer l\'OM à huis clos même pour ses matches à l\'extérieur, comme ça plus personne ne pourra jamais plus rien reprocher à personne.',
+    },
+  },
+  {
     id: 'perrin-nantes-versailles-coupe-france-2026-12-20',
     date: '2026-12-20',
     cat: 'Coupe de France',
