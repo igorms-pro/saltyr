@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'paris-fc-coupe-france-sochaux-2026-12-22',
+    date: '2026-12-22',
+    cat: 'Coupe de France',
+    text: 'Le fait que le Paris FC, racheté fin 2024 par la famille Arnault et Red Bull et actuellement solide dauphin du PSG en tête de la Ligue 1, s\'effondre dimanche 20 décembre à domicile, au stade Jean-Bouin, en 32es de finale de Coupe de France face à Sochaux, 15e de Ligue 2 et sans la moindre victoire depuis septembre, qui renverse l\'avantage parisien signé Sinayoko grâce à l\'égalisation de Gomel puis au doublé de Djoco, prouve qu\'un projet construit à coups de millions reste incapable d\'acheter l\'état d\'esprit qui fait les grands clubs, peu importe que cette désillusion en coupe ne pèse strictement rien face à une saison de championnat historique qui vaut largement mieux qu\'un trophée annexe.',
+    pour: 46,
+    answers: {
+      passionne: 'Les millions d\'Arnault et de Red Bull ne rachètent pas une âme : se faire sortir à domicile par une équipe de L2 qui n\'a pas gagné depuis l\'été, ça résume très bien ce club hors-sol qui joue aux grands sans en avoir l\'histoire.',
+      objectif: 'Dimanche 20 décembre, stade Jean-Bouin : le Paris FC (2e de Ligue 1) ouvre le score par Sinayoko (11e) avant de s\'incliner 3-2 face à Sochaux (15e de Ligue 2), qui égalise par Gomel puis prend l\'avantage grâce à un doublé de Djoco ; Krasso réduit l\'écart à la 78e sans éviter l\'élimination en 32es de finale.',
+      dubitatif: 'Entre un simple accident de parcours dans une compétition secondaire et un vrai symptôme de fragilité mentale, difficile à dire : on en reparlera si le Paris FC craque aussi dans la course au podium de Ligue 1 d\'ici la fin de la saison.',
+      nuance: 'Que la Coupe de France réserve une surprise à un club de Ligue 1 n\'a rien d\'exceptionnel, ça arrive chaque année à quelqu\'un ; mais perdre à domicile contre une équipe sans victoire depuis l\'été pose quand même une vraie question sur l\'état d\'esprit d\'un promu qui vise le podium.',
+      nostalgique: 'Avant les milliards et les rachats clinquants, la Coupe de France c\'était déjà ça : le gros qui tombe chez lui face au petit qui n\'a plus rien à perdre. Au moins cette magie-là, elle, n\'a pas de prix.',
+      provocateur: 'Prochaine étape logique pour la famille Arnault : racheter Sochaux aussi, comme ça plus aucun risque de se faire sortir de la Coupe par une équipe qu\'on ne possède pas encore.',
+    },
+  },
+  {
     id: 'om-uefa-tas-levski-huis-clos-2026-12-21',
     date: '2026-12-21',
     cat: 'Europa League',
