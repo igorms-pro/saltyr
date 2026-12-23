@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'mbappe-contribution-defensive-liga-2026-12-23',
+    date: '2026-12-23',
+    cat: 'Clubs',
+    text: 'Le fait que Kylian Mbappé continue cette saison d\'afficher l\'une des pires contributions défensives de toute la Liga, après avoir terminé l\'exercice précédent carrément dernier sur 344 joueurs recensés par FotMob avec seulement six actions défensives sur toute l\'année, prouve qu\'un attaquant payé pour planter des buts n\'a strictement aucune obligation de courir après le ballon quand le Real Madrid ne l\'a pas, peu importe que cette allergie chronique au repli déséquilibre régulièrement son équipe et nourrisse depuis des mois les critiques jusque dans les médias espagnols.',
+    pour: 44,
+    answers: {
+      passionne: 'Mbappé est payé des dizaines de millions pour mettre le ballon au fond, pas pour faire des tacles récupérateurs à 40 mètres de ses propres buts. Qu\'il finisse dernier de Liga en contribution défensive, c\'est juste la preuve qu\'il met son énergie exactement là où elle rapporte : devant le but adverse.',
+      objectif: 'Selon les données FotMob, Mbappé a terminé la saison 2025-2026 à la 344e et dernière place des joueurs de Liga en actions défensives par 90 minutes, avec seulement six actions relevées sur toute la saison (0,2 par match). Sur l\'exercice en cours, il affiche malgré tout 17 buts et 4 passes décisives en championnat, pour une note moyenne de 8,21.',
+      dubitatif: 'Entre un vrai problème structurel qui finira par coûter des points serrés au Real et une statistique anecdotique qui ne pèse rien tant que les buts tombent à la pelle, difficile de trancher : on en reparle si Madrid perd un titre à cause d\'un bloc équipe déséquilibré.',
+      nuance: 'Qu\'un buteur pur économise son énergie pour la surface plutôt que pour la récupération se défend tactiquement ; mais qu\'il soit à ce point hors norme, dernier sur 344 joueurs recensés, interroge quand même sur l\'équilibre qu\'il impose à des coéquipiers obligés de courir deux fois plus pour compenser.',
+      nostalgique: 'Avant, un grand attaquant revenait défendre par fierté et par respect pour ceux qui couraient pour lui ; aujourd\'hui on sort des statistiques pour justifier qu\'il reste planté au milieu de terrain à attendre le renversement de jeu.',
+      provocateur: 'Prochaine étape logique pour Mbappé : négocier une clause dans son contrat qui l\'exempte purement et simplement de repasser le milieu de terrain quand le Real perd le ballon. Au moins les statistiques seront honnêtes.',
+    },
+  },
+  {
     id: 'paris-fc-coupe-france-sochaux-2026-12-22',
     date: '2026-12-22',
     cat: 'Coupe de France',
