@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'ol-nancy-but-refuse-sans-var-cdf-2026-12-24',
+    date: '2026-12-24',
+    cat: 'Coupe de France',
+    text: 'Le fait que Lyon n\'obtienne sa qualification en 32es de finale de Coupe de France qu\'aux tirs au but face à Nancy, pensionnaire de Ligue 2, après qu\'un but de Lucas Schnepp dans les ultimes secondes du temps additionnel ait été refusé sans la moindre assistance vidéo, le ballon repoussé sur la ligne par Khalis Merah, et que Rémi Himbert n\'écope que d\'un simple carton jaune sur une faute que l\'entraîneur nancéien juge à expulsion, prouve que la Coupe de France sacrifie l\'équité sportive des petits clubs en leur refusant l\'accès à la VAR réservée aux grosses affiches de Ligue 1, peu importe qu\'aucun ralenti disponible ne démontre formellement que le ballon ait franchi la ligne et que Lyon se soit lui-même heurté à deux reprises à ses propres montants durant la rencontre.',
+    pour: 48,
+    answers: {
+      passionne: 'Un but refusé sans la moindre vidéo, un rouge qui ne tombe jamais, et Nancy qui repart les mains vides aux tirs au but : la Coupe de France reste le folklore qu\'on vend aux petits clubs pendant que les cadors gardent la technologie pour les affiches qui rapportent. Scandaleux.',
+      objectif: 'Dimanche 20 décembre au Groupama Stadium : Nancy (L2) ouvre le score dès la 13e minute, égalise à la 90+2 par Lucas Schnepp, puis voit une tête du même Schnepp repoussée sur la ligne par Khalis Merah à la 90+6, sans recours vidéo possible à ce stade de la compétition. Rémi Himbert, auteur d\'une faute sur Walid Bouabdelli, n\'écope que d\'un carton jaune. Lyon se qualifie aux tirs au but, 4-1, grâce à deux arrêts de Greif.',
+      dubitatif: 'Entre un sauvetage parfaitement légal sur la ligne et un but fantôme refusé à tort, aucune image ne tranche vraiment : tant qu\'un angle ne montre pas clairement le ballon franchir la ligne, impossible de donner raison à Tanchot sur sa seule parole.',
+      nuance: 'Que Nancy enrage après une élimination aussi serrée se comprend très bien, l\'absence de vidéo sur une action aussi litigieuse interroge forcément ; mais crier au vol alors que les ralentis ne prouvent rien de façon certaine, et que Lyon a lui-même buté deux fois sur ses propres montants, relève autant de la frustration sportive que du scandale avéré.',
+      nostalgique: 'Avant, on sortait d\'une Coupe de France sur une boulette de gardien ou un exploit collectif, pas sur l\'absence d\'un outil technologique que personne n\'avait en tête à l\'époque. Maintenant chaque élimination sans VAR ressemble immédiatement à un déni de justice.',
+      provocateur: 'Prochaine étape logique pour la Coupe de France : équiper les buts des clubs de National et de Ligue 2 d\'un capteur GPS intégré, comme ça même sans VAR officielle, au moins le ballon encaissera la vérité à la place de l\'arbitre.',
+    },
+  },
+  {
     id: 'mbappe-contribution-defensive-liga-2026-12-23',
     date: '2026-12-23',
     cat: 'Clubs',
