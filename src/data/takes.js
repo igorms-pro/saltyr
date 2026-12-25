@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'fff-bastien-jeanne-suspendus-turpin-2026-12-25',
+    date: '2026-12-25',
+    cat: 'Arbitrage',
+    text: 'Le fait que la FFF suspende à titre conservatoire, le 15 décembre, Benoît Bastien et Philippe Jeanne, respectivement directeur technique adjoint et instructeur-manager de l\'arbitrage, après la fuite d\'une visioconférence interne où ils critiquaient durement Clément Turpin, rendue publique par le journaliste Romain Molina, et ouvre une procédure disciplinaire pour « propos inadmissibles », prouve que la fédération protège avant tout la réputation de son arbitre vedette plutôt que de faire toute la lumière sur des pratiques de désignation contestées en interne, peu importe qu\'aucune preuve indépendante ne vienne à ce jour confirmer les accusations lancées par les deux cadres sur une prétendue mésentente entre Turpin et Anthony Drouet lors d\'un Marseille-Paris FC.',
+    pour: 46,
+    answers: {
+      passionne: 'Deux cadres qui balancent en interne ce que tout le monde pense tout bas sur Turpin, et c\'est eux qu\'on suspend pendant que le principal concerné continue d\'officier tranquillement : la FFF protège son chouchou au lieu de nettoyer sa propre maison.',
+      objectif: 'Le 15 décembre, la FFF suspend à titre conservatoire Benoît Bastien et Philippe Jeanne après la diffusion par le journaliste Romain Molina d\'une visioconférence de débriefing post-J13 où les deux hommes critiquent Clément Turpin et évoquent une mésentente avec Anthony Drouet lors d\'OM-Paris FC (2-3). Le président Philippe Diallo juge leurs propos « pas acceptables » ; une procédure disciplinaire est ouverte, sans sanction définitive à ce stade.',
+      dubitatif: 'Entre un vrai problème de gouvernance dans l\'arbitrage français et deux cadres sanctionnés pour avoir mal choisi leurs mots lors d\'un appel censé rester privé, impossible de trancher tant qu\'aucune enquête indépendante n\'a confirmé quoi que ce soit sur les désignations : on verra ce que dit la procédure disciplinaire.',
+      nuance: 'Qu\'une fédération sanctionne des propos tenus en interne sur un de ses arbitres se défend, la hiérarchie a besoin d\'un minimum de respect ; mais réagir aussi vite sur la forme d\'un appel qui a fuité sans jamais creuser le fond de ce qui a été dit sur les désignations interroge quand même sur les vraies priorités de la FFF.',
+      nostalgique: 'Avant, les histoires de couloirs entre cadres de l\'arbitrage restaient entre eux, réglées à huis clos sans que personne n\'en entende jamais parler. Maintenant la moindre visioconférence finit sur les réseaux et se transforme en scandale national.',
+      provocateur: 'Prochaine étape logique pour la FFF : équiper ses propres réunions internes d\'un brouilleur anti-fuite, comme ça même Romain Molina n\'entendra plus jamais ce qu\'elle pense vraiment de ses arbitres.',
+    },
+  },
+  {
     id: 'ol-nancy-but-refuse-sans-var-cdf-2026-12-24',
     date: '2026-12-24',
     cat: 'Coupe de France',
