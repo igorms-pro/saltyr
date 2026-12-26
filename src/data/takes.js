@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'om-chapron-tricheur-lettre-canal-2026-12-26',
+    date: '2026-12-26',
+    cat: 'Clubs',
+    text: 'Le fait que la direction de l\'Olympique de Marseille adresse un courrier officiel à Canal+ pour protester contre le consultant Tony Chapron, qui a affirmé sur le Late Football Club, après la décision de la DNCG de retirer un point au club, que l\'OM « triche depuis des années » et qu\'« à un moment donné ils payent », prouve que le club a enfin raison de refuser qu\'on le traite publiquement de fraudeur sans la moindre preuve, peu importe que ce réflexe du courrier recommandé à chaque punchline un peu piquante nourrisse depuis des années l\'image d\'un club obsédé par le complot médiatique dès qu\'on ose le critiquer.',
+    pour: 45,
+    answers: {
+      passionne: 'Un ancien arbitre reconverti consultant qui balance « ils trichent depuis des années » en prime time sans l\'ombre d\'une preuve, et il faudrait que l\'OM encaisse sans moufter ? Chapron a traité tout un club de fraudeur sur un plateau télé, la lettre à Canal+ est la moindre des réponses.',
+      objectif: 'Sur le Late Football Club, après la décision de la DNCG de retirer un point à l\'OM, Tony Chapron a déclaré que le club « triche depuis des années » et qu\'« à un moment donné ils payent ». Selon RMC Sport, la direction marseillaise a envoyé un courrier à Canal+ pour protester, visant aussi des propos de Laure Boulleau sur les supporters du club. Canal+ n\'a pas réagi publiquement à ce jour.',
+      dubitatif: 'Entre un consultant qui a clairement dépassé les bornes et un club abonné aux courriers de protestation dès qu\'une critique pique un peu trop, difficile de dire si cette fois c\'est vraiment différent : on verra si Canal+ répond ou si ça finit comme d\'habitude, aux oubliettes.',
+      nuance: 'Que l\'OM s\'agace d\'être traité de tricheur en direct sans la moindre preuve se comprend, aucun club ne devrait avaler ça sans réagir ; mais sortir une lettre officielle à chaque saillie d\'un consultant alimente aussi, depuis des années, l\'image d\'un club hypersensible qui transforme chaque critique en complot médiatique.',
+      nostalgique: 'Avant, un consultant pouvait descendre un club en direct le vendredi soir et tout le monde passait à autre chose le lundi matin. Maintenant la moindre punchline finit en courrier recommandé chez le diffuseur.',
+      provocateur: 'Prochaine étape logique pour l\'OM : exiger un droit de regard contractuel sur les punchlines de Chapron avant chaque Late Football Club, histoire de les valider en interne avant diffusion.',
+    },
+  },
+  {
     id: 'fff-bastien-jeanne-suspendus-turpin-2026-12-25',
     date: '2026-12-25',
     cat: 'Arbitrage',
