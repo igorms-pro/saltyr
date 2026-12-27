@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'cdf-16e-tirage-sans-tete-de-serie-2026-12-27',
+    date: '2026-12-27',
+    cat: 'Coupe de France',
+    text: 'Le fait que le tirage au sort totalement intégral des 16es de finale de la Coupe de France, effectué dimanche 20 décembre sans le moindre chapeau, envoie par pur hasard le PSG affronter l\'US Concarneau pendant que l\'OM et l\'OL héritent eux aussi d\'adversaires de division inférieure, sans qu\'aucun des trois plus gros clubs de Ligue 1 ne se croise avant une éventuelle demi-finale, prouve qu\'il est grand temps d\'instaurer des têtes de série dès ce stade pour enfin provoquer un vrai choc entre grandes écuries qui ferait vibrer tout le pays, peu importe qu\'un tirage protégé retirerait justement au petit club du week-end sa seule vraie chance de croiser un cador et de rêver d\'exploit jusqu\'au bout du tableau.',
+    pour: 44,
+    answers: {
+      passionne: 'Encore un tirage où les trois plus gros clubs du pays s\'offrent un parcours fléché jusqu\'en quarts sans jamais se croiser : la Coupe de France mérite un vrai choc entre cadors avant la finale, pas un énième Goliath contre le club du coin.',
+      objectif: 'Le tirage au sort des 16es de finale, effectué dimanche 20 décembre sans aucun chapeau ni protection géographique, envoie le PSG affronter l\'US Concarneau, l\'OM l\'ES Thaon et l\'OL Chambly, trois adversaires de division inférieure. Les rencontres se disputeront le week-end du 9 et 10 janvier 2027 ; aucun des trois clubs de Ligue 1 ne croisera un autre cador avant un éventuel dernier carré.',
+      dubitatif: 'Entre une Coupe qui produit parfois un vrai exploit et des cadors qui finissent presque toujours par passer tranquillement, difficile de savoir si des têtes de série changeraient grand-chose : on verra d\'abord si Concarneau, Thaon ou Chambly ne créent pas la surprise avant de réclamer une réforme du tirage.',
+      nuance: 'Que les suiveurs rêvent d\'un choc entre cadors dès les 16es se comprend, ce serait un sacré coup de projecteur sur la compétition ; mais retirer le hasard du tirage pour fabriquer ce choc reviendrait aussi à priver chaque saison un club amateur de sa seule vraie chance de vivre une soirée de légende face à un grand nom.',
+      nostalgique: 'Avant, personne ne se plaignait de tomber sur un petit club en 16es, on savait que c\'était ça, la vraie magie de la Coupe de France. Maintenant, on réclame des têtes de série juste pour avoir un choc entre gros sur les écrans avant la finale.',
+      provocateur: 'Prochaine étape logique pour la FFF : vendre aux enchères le droit de tomber sur le PSG en 16es, comme ça au moins Concarneau aurait pu se faire un peu d\'argent avant de se faire sortir 6-0.',
+    },
+  },
+  {
     id: 'om-chapron-tricheur-lettre-canal-2026-12-26',
     date: '2026-12-26',
     cat: 'Clubs',
