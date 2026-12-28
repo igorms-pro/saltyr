@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'concarneau-psg-guingamp-2026-12-28',
+    date: '2026-12-28',
+    cat: 'Coupe de France',
+    text: 'Le fait que Concarneau et la FFF délocalisent le 16e de finale de Coupe de France face au PSG du 9 janvier vers le Roudourou de Guingamp, un stade cinq fois plus grand où plus de 18 000 billets se sont arrachés contre seulement 3 422 places chez eux, prouve qu\'il est normal de vouloir faire vivre ce moment historique au maximum de monde possible et de sécuriser les finances du club, peu importe que ça revienne à priver les supporters concarnois de voir leur équipe affronter le PSG sur leurs propres gradins, dans leur propre stade, pour une soirée qui n\'arrivera peut-être plus jamais.',
+    pour: 46,
+    answers: {
+      passionne: 'Un 16e de finale de légende, le genre de soirée que tu racontes à tes petits-enfants, et Concarneau le joue à 20 bornes de chez lui comme un club invité. Trahison pure et simple envers ses propres supporters.',
+      objectif: '3 422 places à Concarneau contre plus de 18 000 à Guingamp : la billetterie a explosé en quelques heures, le club multiplie ses recettes par cinq et toute la Bretagne peut suivre le match sur place plutôt que devant un écran.',
+      dubitatif: 'Attendons de voir l\'ambiance au Roudourou le 9 janvier avant de crier à la trahison ou au coup de génie financier, un stade plein reste un stade plein, peu importe la ville.',
+      nuance: 'Les Concarnois ont raison de regretter de ne pas jouer devant leurs propres gradins pour le match de leur histoire, mais difficile de reprocher au club de vouloir faire profiter cinq fois plus de monde d\'une soirée pareille.',
+      nostalgique: 'Avant, le petit poucet jouait chez lui, dans son stade, devant ses 3 000 fidèles, PSG ou pas PSG. Aujourd\'hui on délocalise la magie de la Coupe dès qu\'il y a un chèque à la clé.',
+      provocateur: 'Prochaine étape : Concarneau loue carrément le Parc des Princes pour jouer à domicile, au moins le PSG se sentira chez lui pour une fois.',
+    },
+  },
+  {
     id: 'cdf-16e-tirage-sans-tete-de-serie-2026-12-27',
     date: '2026-12-27',
     cat: 'Coupe de France',
