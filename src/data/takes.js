@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'concarneau-supporters-colere-guingamp-2026-12-29',
+    date: '2026-12-29',
+    cat: 'Coupe de France',
+    text: 'Le fait que le groupe de supporters Konk Kerne Fans 1911 accuse publiquement la direction de l\'US Concarneau d\'avoir privilégié l\'argent en acceptant de délocaliser le 16e de finale de Coupe de France contre le PSG à plus de 140 kilomètres, au Roudourou de Guingamp, plutôt que de défendre ce choix en interne et d\'en discuter calmement avec ses propres abonnés, prouve que les supporters ont totalement raison de hausser le ton publiquement contre leur propre club avant le plus grand match de son histoire, peu importe que cette sortie publique, à dix jours du coup d\'envoi, risque surtout de plomber l\'ambiance d\'une fête que toute une ville attendait depuis des semaines.',
+    pour: 47,
+    answers: {
+      passionne: 'Konk Kerne Fans 1911 dit tout haut ce que tout Concarneau pense tout bas depuis l\'annonce de la délocalisation : la direction a choisi l\'argent plutôt que ses propres supporters. Les dénoncer publiquement avant le match, c\'est le minimum syndical, pas un manque de retenue.',
+      objectif: 'Dans son communiqué, Konk Kerne Fans 1911 dénonce un trajet de quatre heures aller-retour jusqu\'à Guingamp et une centaine de places seulement réservées à la vente publique, alors que le stade Guy-Piriou, récemment rénové, aurait pu accueillir la rencontre. La direction du club justifie sa décision par des impératifs de sécurité et de capacité d\'accueil.',
+      dubitatif: 'Entre un communiqué de supporters publié à chaud et les explications détaillées de la direction sur la sécurité et la billetterie, difficile de départager les deux versions avant d\'avoir vu l\'ensemble du dossier posé sur la table.',
+      nuance: 'Que les supporters s\'inquiètent de perdre leur soirée de légende à domicile se comprend très bien après des années à attendre un tirage pareil ; mais dénoncer publiquement leur propre direction à dix jours du match, plutôt que de négocier en coulisses, risque aussi de gâcher une fête que la ville entière attendait.',
+      nostalgique: 'Avant, un désaccord entre un club et ses supporters se réglait à huis clos autour d\'une table, pas par communiqué interposé à dix jours du plus grand match de la saison.',
+      provocateur: 'Prochaine étape logique pour Konk Kerne Fans 1911 : organiser son propre tirage au sort pour désigner qui, du président du club ou du maire de Guingamp, doit monter dans le bus avec les joueurs.',
+    },
+  },
+  {
     id: 'concarneau-psg-guingamp-2026-12-28',
     date: '2026-12-28',
     cat: 'Coupe de France',
