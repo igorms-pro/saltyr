@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'psg-coupe-intercontinentale-sundowns-2026-12-30',
+    date: '2026-12-30',
+    cat: 'Clubs',
+    text: 'Le fait que le PSG écrase le Mamelodi Sundowns 2-0 en finale de la Coupe Intercontinentale de la FIFA, décrochant ainsi son deuxième sacre mondial consécutif un an seulement après avoir dompté Flamengo aux tirs au but, prouve que le club de la capitale est désormais, sans contestation possible, le meilleur club de la planète, peu importe qu\'écraser à chaque fois un adversaire venu d\'un championnat sans aucun moyen comparable aux siens ne prouve en réalité rien d\'autre que l\'écart financier abyssal qui sépare l\'Europe du reste du monde dans ce sport.',
+    pour: 54,
+    answers: {
+      passionne: 'Deux Coupes Intercontinentales de suite, une Ligue des champions dans la foulée : ce PSG écrase son époque comme jamais un club français ne l\'a fait, et ceux qui minimisent ça n\'ont simplement jamais vu un club dominer la planète entière à ce point.',
+      objectif: 'Buts de Ferran Torres (44e) et Quentin Ndjantou en fin de match, victoire 2-0 au stade Ahmad bin Ali d\'Al Rayyan le 16 décembre : le PSG conserve le titre remporté un an plus tôt face à Flamengo et devient le premier club à réaliser le doublé depuis la création de l\'épreuve en 2025.',
+      dubitatif: 'Le Mamelodi Sundowns, champion d\'Afrique du Sud, affrontait un club avec un budget sans commune mesure avec le sien : avant de parler de "meilleur club du monde", attendons un adversaire qui joue vraiment dans la même cour.',
+      nuance: 'Deux titres mondiaux en deux ans, c\'est un exploit qu\'aucun club français n\'avait jamais approché ; mais tant que la Coupe Intercontinentale oppose des budgets aussi déséquilibrés, elle dit plus sur l\'économie du foot mondial que sur sa hiérarchie sportive.',
+      nostalgique: 'La Coupe Intercontinentale, à l\'époque où le Santos de Pelé ou le Boca de Maradona pouvaient vraiment faire douter un club européen, ça avait une autre saveur que ce remake à sens unique.',
+      provocateur: 'Prochaine étape pour le PSG : réclamer une Coupe Intracontinentale, histoire d\'avoir enfin un adversaire capable de leur tenir deux mi-temps.',
+    },
+  },
+  {
     id: 'concarneau-supporters-colere-guingamp-2026-12-29',
     date: '2026-12-29',
     cat: 'Coupe de France',
