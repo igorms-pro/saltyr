@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'rennes-regragui-tambouret-2026-12-31',
+    date: '2026-12-31',
+    cat: 'Ligue 1',
+    text: 'Le fait que le Stade Rennais écarte son intérimaire Sébastien Tambouret, auteur de trois victoires en quatre matchs depuis le limogeage de Franck Haise, pour installer Walid Regragui, demi-finaliste du Mondial 2022 avec le Maroc mais qui n\'a jamais dirigé le moindre club européen, prouve que les Pinault ont enfin l\'ambition d\'aller chercher un vrai nom plutôt que de bricoler en interne, peu importe que ce choix revienne à sacrifier un intérimaire qui relançait la machine pour offrir un essai gratuit à un sélectionneur dont personne ne sait s\'il saura gérer un vestiaire de club, un calendrier à trois matchs par semaine et un mercato d\'hiver.',
+    pour: 47,
+    answers: {
+      passionne: 'Walid Regragui, c\'est un demi-finaliste du Mondial, pas un bricoleur de National 2 : Rennes a enfin l\'ambition de son budget, tant pis pour Tambouret, le foot n\'est pas un conte de fées pour intérimaires sympathiques.',
+      objectif: 'Trois victoires et une défaite en quatre matchs pour Tambouret depuis le 27 novembre, mais Regragui a signé un contrat jusqu\'en 2028 et a été présenté dès le lendemain de sa nomination, le 14 décembre : la décision était prise avant même de connaître le bilan complet de l\'intérim.',
+      dubitatif: 'Diriger les Lions de l\'Atlas en sélection et gérer un vestiaire de club en Ligue 1 avec trois matchs par semaine, ce n\'est pas le même métier : attendons de voir Regragui dans le money-time de janvier avant de parler de coup de maître.',
+      nuance: 'Que Rennes veuille un nom capable de redonner une identité européenne au club se comprend très bien après des mois de crise ; mais écarter un intérimaire qui venait tout juste de relancer la machine pour un pari totalement inédit en club, c\'est aussi beaucoup d\'incertitude d\'un coup.',
+      nostalgique: 'À l\'époque où Rennes construisait sur la durée avec un Christian Gourcuff resté des années sur le banc, un club ne jouait pas à la chaise musicale avec son entraîneur tous les deux mois.',
+      provocateur: 'Prochaine étape logique pour Rennes : virer Regragui à la trêve de février si les résultats stagnent, et rappeler Tambouret en intérimaire permanent à vie.',
+    },
+  },
+  {
     id: 'psg-coupe-intercontinentale-sundowns-2026-12-30',
     date: '2026-12-30',
     cat: 'Clubs',
