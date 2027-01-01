@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'thauvin-capitaine-lens-2027-01-01',
+    date: '2027-01-01',
+    cat: 'Ligue 1',
+    text: 'Le fait que Florian Thauvin, capitaine du RC Lens tombé de la tête de la Ligue 1 ce week-end après la défaite face à l\'OM, ait repoussé une offre de Besiktas pour rester fidèle au maillot jusqu\'en fin de saison alors qu\'une partie du vestiaire conteste son brassard depuis son coup de gueule sur Canal+ après la déroute à Leipzig, prouve qu\'un capitaine qui refuse l\'argent turc pour se battre pour le titre mérite toute la confiance du club, peu importe qu\'un brassard contesté en interne et un joueur déjà tenté par un ailleurs soit exactement le genre de poison qui peut faire dérailler une saison entière.',
+    pour: 52,
+    answers: {
+      passionne: 'Thauvin a dit non à l\'argent turc pour continuer à se battre pour le titre avec Lens, et le vestiaire devrait lui baiser les pieds au lieu de chercher des poux à son brassard.',
+      objectif: 'Selon La Voix du Nord, Thauvin a rejeté une offre de Besiktas avant la trêve et reste sous contrat jusqu\'en 2028 ; son coup de gueule sur Canal+ après la défaite 3-1 à Leipzig a précédé de peu la perte de la première place au profit du PSG ce week-end.',
+      dubitatif: 'Entre une offre turque qui peut revenir en janvier et un vestiaire qui digère encore le coup de gueule sur Canal+, attendons de voir comment Lens gère la suite de son mercato avant de couronner ou d\'enterrer son capitaine.',
+      nuance: 'Qu\'un joueur refuse une offre pour continuer à se battre pour un titre, ça se respecte ; mais un capitaine qui doit s\'excuser en direct et dont le brassard est discuté en interne n\'a plus tout à fait la légitimité tranquille qu\'exige ce rôle.',
+      nostalgique: 'À l\'époque où un capitaine réglait ses coups de sang dans le vestiaire et pas devant les caméras de Canal+, ces embrouilles-là se lavaient à huis clos, pas en prime time.',
+      provocateur: 'Prochaine étape pour Lens : un vote à bulletin secret dans le vestiaire pour savoir si Thauvin garde le brassard, ou si Besiktas peut venir le récupérer gratuitement le mois prochain.',
+    },
+  },
+  {
     id: 'rennes-regragui-tambouret-2026-12-31',
     date: '2026-12-31',
     cat: 'Ligue 1',
