@@ -39,6 +39,21 @@ export const TAKES = [
   // ==== TAKES D'ACTU (ajoutés chaque matin depuis les news de la veille) ====
   // <NEWS_TAKES> — l'agent quotidien insère ici, ne pas supprimer cette ancre
   {
+    id: 'chevalier-psg-depart-2027-01-02',
+    date: '2027-01-02',
+    cat: 'Mercato',
+    text: 'Le fait que Lucas Chevalier, arrivé au PSG l\'été dernier avec le statut de numéro un annoncé, n\'ait pas disputé la moindre minute de compétition cette saison derrière Matvey Safonov et réclame désormais ouvertement un départ dès ce mercato d\'hiver, avec Rennes en embuscade, prouve qu\'un gardien international français a parfaitement raison de vouloir sauver sa carrière plutôt que de pourrir sur un banc doré, peu importe qu\'un transfert bouclé six mois à peine après son arrivée au prix fort ressemble surtout à un fiasco sportif dont le PSG sera seul responsable.',
+    pour: 47,
+    answers: {
+      passionne: 'Un gardien de ce niveau qui regarde Safonov soir après soir sans jouer une seule minute depuis le début de saison, c\'est un scandale sportif : que Chevalier parte tout de suite, sa carrière et les Bleus n\'ont pas de temps à perdre.',
+      objectif: 'Recruté l\'été dernier pour devenir numéro un, Chevalier n\'a disputé aucune minute officielle depuis le début de la saison 2026-2027 ; le PSG conditionnerait son départ à l\'arrivée d\'un remplaçant, et Rennes, Tottenham et l\'Inter Milan sont cités parmi les pistes.',
+      dubitatif: 'Entre un PSG qui pose ses conditions, un joueur qui n\'a rien confirmé publiquement et des pistes qui changent de nom chaque jour dans la presse, attendons la clôture du mercato avant de parler de départ acté.',
+      nuance: 'Qu\'un gardien de ce calibre veuille retrouver du temps de jeu avant les prochaines échéances en Bleu, ça se comprend très bien ; mais partir six mois à peine après avoir signé, sans avoir vraiment forcé la porte sur le terrain, ça laisse aussi un goût d\'échec personnel.',
+      nostalgique: 'À l\'époque où un gardien attendait parfois deux ou trois ans son tour sans se plaindre avant de devenir titulaire à vie, ce genre de bras de fer dès la première saison aurait choqué bien plus de monde.',
+      provocateur: 'Prochaine étape logique pour Chevalier : signer à Rennes en prêt, retrouver le banc trois matchs plus tard, et réclamer un nouveau transfert avant la fin de l\'hiver.',
+    },
+  },
+  {
     id: 'thauvin-capitaine-lens-2027-01-01',
     date: '2027-01-01',
     cat: 'Ligue 1',
